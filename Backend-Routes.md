@@ -8,8 +8,9 @@
 * `POST /api/dokis` - Associates doki with a user --> `POST /api/user/doki`
 
 ### `users` --> `GET /api/user`
-* `GET /api/users/:userId` - Returns user information
-* `PUT /api/users/:userId` - Updates user's dailyStepCount
-* `GET /api/users/:userId/doki` - Returns user_doki
-* `PUT /api/users/:userId/doki` - Updates user_doki's isEgg status
+* `GET /api/user` - Returns user information
+* `PUT /api/user` - Updates user's dailyStepCount
+* `GET /api/user/doki` - Returns user_doki
+* `POST /api/user/doki` - Associates user with randomized doki
+* `PUT /api/user/doki` - Updates user_doki's isEgg status
 
