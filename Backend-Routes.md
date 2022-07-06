@@ -1,6 +1,7 @@
 ## Authentication Routes
 * `POST /auth/login` - User Login
 * `POST /auth/signup` - User Sign up
+* `GET /auth/me` - Persist user login
 
 ## API Routes
 ### `dokis`
