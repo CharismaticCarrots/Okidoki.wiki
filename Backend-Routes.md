@@ -6,7 +6,7 @@
 ### `dokis`
 * `GET /api/dokis` - Returns all starter dokis
 
-### `users` 
+### `user` 
 * `GET /api/user` - Returns user information
 * `PUT /api/user` - Updates user's dailyStepGoal and carrotCount
 * `GET /api/user/doki` - Returns user_doki
