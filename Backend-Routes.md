@@ -4,10 +4,9 @@
 
 ## API Routes
 ### `dokis`
-* `GET /api/dokis` - Returns all starter dokis --> May not be necessary 
-* `POST /api/dokis` - Associates doki with a user --> `POST /api/user/doki`
+* `GET /api/dokis` - Returns all starter dokis
 
-### `users` --> `GET /api/user`
+### `users` 
 * `GET /api/user` - Returns user information
 * `PUT /api/user` - Updates user's dailyStepCount
 * `GET /api/user/doki` - Returns user_doki
