@@ -5,17 +5,16 @@
 * Player can select one of three eggs to begin
 * Player can select goals/ fitness level to adjust the difficulty mode of the game
 * Player can view egg’s hatch progress bar on main view
-* After hatching, Player can view pet avatar’s mood and hunger level and currency count (carrot count) on main view
+* After hatching, Player can view doki’s mood and hunger level and currency count (carrot count) on main view
 * Player can view details on personal health data (user’s step count)
 * Player can maintain mood and hunger bars with daily carrot currency reward, which are calculated based on player’s goals
-* If player neglects pet for a week, pet will fall asleep and require carrots to wake up
-* Hunger bar is affected by being fed carrots.
-* Mood bar is affected by play, which costs carrots.
+* If player neglects doki for a week, doki will fall asleep and require carrots to wake up
+* Hunger bar is affected by being fed carrots
 
 # Tier 2 Features:
-* Player can receive push notification reminders based on pet status bars
-* If hunger or mood level falls below 50%
-* Player can create accounts and login with Google or Facebook
+* Mood bar is affected by toys, which costs carrots
+* Player can receive push notification reminders based on pet status bars (If hunger or mood level falls below 50%)
+* Player can create accounts and log in with Google or Facebook
 * Player can earn carrots via other health stats  — standing, running, cycling
 
 # Tier 3 Features:
