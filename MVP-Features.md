@@ -12,8 +12,8 @@
 * Hunger bar is affected by being fed carrots
 
 # Tier 2 Features:
-* Player can buy a toy from a store
-* Player item is stored in their backpack
+* Player can view a store with items
+* Player can buy and item and store it in their backpack
 * Mood bar is affected by toys, which costs carrots
 * Player can receive push notification reminders based on pet status bars (If hunger or mood level falls below 50%)
 * Player can create accounts and log in with Google or Facebook
