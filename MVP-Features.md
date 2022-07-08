@@ -1,4 +1,3 @@
-# MVP Features 
 
 # Tier 1 Features
 * Player can create an account and sign in
