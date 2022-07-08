@@ -1,6 +1,6 @@
 # MVP Features 
 
-# (Tier 1):
+# Tier 1 Features:
 * Player can create an account and sign in
 * Player can select one of three eggs to begin
 * Player can select goals/ fitness level to adjust the difficulty mode of the game
