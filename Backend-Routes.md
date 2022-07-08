@@ -3,8 +3,6 @@
 * `POST /auth/signup` - User Sign up
 
 ## API Routes
-### `dokis`
-* `GET /api/dokis` - Returns all starter dokis
 
 ### `user` 
 * `GET /api/user` - Returns user information
@@ -13,3 +11,8 @@
 * `POST /api/user/doki` - Associates user with randomized doki
 * `PUT /api/user/doki` - Updates user_doki's isEgg status
 
+### `dokis`
+* `GET /api/dokis` - Returns all starter dokis
+
+### `items`
+* `GET /api/items` - Returns all items
