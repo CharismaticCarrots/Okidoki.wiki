@@ -26,7 +26,6 @@
 * Player can level up pet
 
 # Stretch Goals
-* Players can interact with each other in-game
 * Players can invite and add friends to their friends list
 * Players can enable access to phone/facebook contacts to invite friends
 * Players can view other players’ stats via a leaderboard
