@@ -1,6 +1,6 @@
 # MVP Features 
 
-# Tier 1 Features:
+# Tier 1 Features
 * Player can create an account and sign in
 * Player can select one of three eggs to begin
 * Player can select goals/ fitness level to adjust the difficulty mode of the game
@@ -11,7 +11,7 @@
 * If player neglects doki for a week, doki will fall asleep and require carrots to wake up
 * Hunger bar is affected by being fed carrots
 
-# Tier 2 Features:
+# Tier 2 Features
 * Player can browse items on store view
 * Player can purchase and item and store it in their backpack
 * Player can maintain mood level with toy
@@ -19,7 +19,7 @@
 * Player can create accounts and log in with Google or Facebook
 * Player can earn carrots by improving other Apple healthkit stats  — standing, running, cycling
 
-# Tier 3 Features:
+# Tier 3 Features
 * Players can unlock achievements
 * Daily goals — You’ve walked a mile today!
 * Life-time goals — You’ve walked the entire distance of Europe!
