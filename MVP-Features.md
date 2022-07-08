@@ -7,7 +7,7 @@
 * Player can view egg’s hatch progress bar on main view
 * After hatching, Player can view doki’s mood and hunger level and currency count (carrot count) on main view
 * Player can view details on personal health data (user’s step count)
-* Player can maintain mood and hunger bars with daily carrot currency reward, which are calculated based on player’s goals
+* Player can maintain fullness level with daily carrot currency reward, which are calculated based on player’s goals
 * If player neglects doki for a week, doki will fall asleep and require carrots to wake up
 * Hunger bar is affected by being fed carrots
 
