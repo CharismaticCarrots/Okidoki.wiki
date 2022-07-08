@@ -26,7 +26,7 @@
 * Player will be able to purchase additional eggs/pets
 * Player can level up pet
 
-# Stretch Goals:
+# Stretch Goals
 * Players can interact with each other in-game
 * Players can invite and add friends to their friends list
 * Players can enable access to phone/facebook contacts to invite friends
