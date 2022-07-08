@@ -15,10 +15,9 @@
 * Player can browse items on store view
 * Player can purchase and item and store it in their backpack
 * Player can maintain mood level with toy
-* Mood bar is affected by toys, which costs carrots
 * Player can receive push notification reminders based on pet status bars (If hunger or mood level falls below 50%)
 * Player can create accounts and log in with Google or Facebook
-* Player can earn carrots via other health stats  — standing, running, cycling
+* Player can earn carrots by improving other Apple healthkit stats  — standing, running, cycling
 
 # Tier 3 Features:
 * Players can unlock achievements
