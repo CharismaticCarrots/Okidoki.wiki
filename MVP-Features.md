@@ -8,7 +8,7 @@
 * After hatching, Player can view doki’s mood and hunger level and currency count (carrot count) on main view
 * Player can view details on personal health data (user’s step count)
 * Player can maintain fullness level with daily carrot currency reward (Fullness level decrements based on lastFed time)
-* Hunger bar is affected by being fed carrots
+* Fullness bar is affected by being fed carrots
 
 # Tier 2 Features
 * Player can browse items on store view
