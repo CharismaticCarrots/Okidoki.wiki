@@ -27,6 +27,6 @@
 
 # Stretch Goals
 * Players can invite and add friends to their friends list
-* Players can enable access to phone/facebook contacts to invite friends
+* Players can enable access to phone/Facebook contacts to invite friends
 * Players can view other players’ stats via a leaderboard
 * Players can interact and chat with others’ and their pets in a game lobby
