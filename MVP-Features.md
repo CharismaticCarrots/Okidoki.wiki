@@ -7,14 +7,13 @@
 * Player can view egg’s hatch progress bar on main view
 * After hatching, Player can view doki’s mood and hunger level and currency count (carrot count) on main view
 * Player can view details on personal health data (user’s step count)
-* Player can maintain fullness level with daily carrot currency reward, which are calculated based on player’s goals
-* If player neglects doki for a week, doki will fall asleep and require carrots to wake up
+* Player can maintain fullness level with daily carrot currency reward (Fullness level decrements based on lastFed time)
 * Hunger bar is affected by being fed carrots
 
 # Tier 2 Features
 * Player can browse items on store view
 * Player can purchase an item and store it in their backpack
-* Player can maintain doki's mood level with toy from backpack
+* Player can maintain doki's mood level with toy from backpack (Mood level decrements based on lastPlayed time)
 * Player can receive push notification reminders based on pet status bars (If fullness or mood level falls below 50%)
 * Player can sign up and log in with Google or Facebook
 * Player can earn carrots by improving other Apple healthkit stats  — standing, running, cycling
