@@ -12,7 +12,7 @@
 
 * `GET /api/user/doki` - Returns user_doki
 * `POST /api/user/doki` - Associates user with randomized doki
-* `PUT /api/user/doki` - Updates user_doki's isEgg status
+* `PUT /api/user/doki` - Updates user_doki's lastFed and lastPlayed times
 
 ***
 
