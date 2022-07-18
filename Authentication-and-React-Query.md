@@ -135,7 +135,9 @@ router.post('/signup', async (req, res, next) => {
 
 ## Redux Query
 
-In our app we decided to use React Query for caching, fetching, and synchronising our data. 
+this is where Kristin explains the front end with React Query and secureStorage~ 
+
+
 
 
 
