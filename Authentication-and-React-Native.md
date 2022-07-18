@@ -86,7 +86,7 @@ router.post('/signin', async (req, res, next) => {
     const user = await User.authenticate(req.body);
     res.json(user);
   } catch (err) {
-    next(err);
+    res.status(422).json({ message: 'Invalid username or password' });
   }
 });
 ```
@@ -133,39 +133,11 @@ router.post('/signup', async (req, res, next) => {
 ```
 # Front End
 
-## Redux Store
+## Redux Query
 
-The redux store is where I made the most changes to the boilerplate code. In their version, they were calling a thunk within a thunk that seemed too confusing to follow. I also handle login and signup in one file, they had it separated into two. 
+In our app we decided to use React Query for caching, fetching, and synchronising our data. 
 
-The initial state is an object because we're only expecting to return one user at a time from the backend, and the way we have the routes set up, we should expect the following object back to be stored in state:
 
-```
-{
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjIsImlhdCI6MTY1NTczMDk4N30.ZzOfzrPkSYFuzM7Jig9aXZkUhXvb1Dh5ZmrKWj8GsY8",
-    "email": "JohnJones@gmail.com",
-    "firstName": "John",
-    "lastName": "Jones"
-}
-```
-There are three thunk creators: `loginUser`, `autoLogin`, `createUser`. They are I hope self explanatory enough. Login will use the POST route, auto will use the GET route, and create will use the /api/users GET route. 
-
-There is also an action called `logout`, this action will clear state and doesn't need a thunk as it does not make a axios request. 
-
-## React 
-
-In order to keep the user logged in, in the highest component of the app/web site we want to use the `autoLogin` thunk creator. In our case it's in App.js file. Here we map dispatch to props and add in a component life cylce method:
-
-```
-  componentDidMount() {
-    const token = localStorage.getItem('token');
-    if (token) {
-      this.props.autoLogin(token);
-    }
-  }
-```
-This is also where we can dictate what components or pages logged in users or guests can see. 
-
-And that's the end! If you have any questions, please feel free to leave comments and I can do a round up later on call! 
 
 
 
