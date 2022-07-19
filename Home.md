@@ -7,7 +7,7 @@ Welcome to the Okidoki wiki! You can find documentation on how we designed and s
 * [Backend Routes](https://github.com/CharismaticCarrots/Okidoki/wiki/Backend-Routes)
 * [Wireframes](https://miro.com/app/board/uXjVOpGRto0=/?share_link_id=283003851282)
 * [Schema](https://drawsql.app/charismaticcarrots/diagrams/okidoki-schema#)
-* [Authentication](https://github.com/CharismaticCarrots/Okidoki/wiki/Authentication-and-React-Native)
+* [Authentication](https://github.com/CharismaticCarrots/Okidoki/wiki/Authentication-and-React-Query)
 * [Connecting Apple Healthkit with a React Native App](https://github.com/CharismaticCarrots/Okidoki/wiki/Connecting-Apple-Healthkit-with-a-React-Native-App)
 
 
