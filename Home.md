@@ -1,4 +1,7 @@
-Welcome to the Okidoki wiki!
+
+![Untitled_Artwork 2](https://user-images.githubusercontent.com/46302411/179835092-9d366543-a9ed-4d3a-a29d-78b69f648486.png)
+
+Welcome to the Okidoki wiki! You can find documentation on how we designed and set up our app here. 
 
 * [Features](https://github.com/CharismaticCarrots/Okidoki/wiki/MVP-Features)
 * [Backend Routes](https://github.com/CharismaticCarrots/Okidoki/wiki/Backend-Routes)
