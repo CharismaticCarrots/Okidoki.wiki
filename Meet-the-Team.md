@@ -1,6 +1,7 @@
-| ![Team_Angel](https://user-images.githubusercontent.com/101146704/179835952-b770d4ec-61d1-4115-a842-bbff3f53c42c.jpeg)  | ![Team_Connie](https://user-images.githubusercontent.com/101146704/179837342-49b9c11a-cd67-49b1-9179-a85acf889d8e.jpeg) | ![Team_Kristin](https://user-images.githubusercontent.com/101146704/179837540-dc73d9dd-75e8-4ca1-9af1-789804312a16.jpeg)  | ![Team_Lydia](https://user-images.githubusercontent.com/101146704/179837544-833ab265-ec91-4e98-9b17-94e259952db4.jpeg) |
+![Team_Angel (1)](https://user-images.githubusercontent.com/101146704/179840255-6980561d-0435-4ee7-9d70-d2dacb5a97d9.png)  | ![Team_Connie (1)](https://user-images.githubusercontent.com/101146704/179840276-df1dd862-407d-427e-8a2b-88c3da701bcb.png) | ![Team_Kristin (1)](https://user-images.githubusercontent.com/101146704/179840287-e3585a2f-398d-4bb8-a660-08675df1e18d.png)  | ![Team_Lydia (1)](https://user-images.githubusercontent.com/101146704/179840299-91379a54-aeee-405e-93c5-7e16aae9d2a4.png) |
 |     :---:     |     :---:     |     :---:     |     :---:     |
 | [Github](https://github.com/angely119)  | [Github](https://github.com/Conniec321)  | [Github](https://github.com/kristinlam)  | [Github](https://github.com/lydiakwa)  |
 | [LinkedIn](https://www.linkedin.com/in/angel-yang-pharmd/)  | [LinkedIn](https://www.linkedin.com/in/conniekaichan/)  | [LinkedIn](https://www.linkedin.com/in/kristin-lam/)  | [LinkedIn](https://github.com/lydiakwa)  
 |
+
 
