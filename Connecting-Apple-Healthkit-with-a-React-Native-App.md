@@ -4,7 +4,6 @@ Initially, when we first conceived the idea to create a health tracking app, we 
 
 Fortunately, we did not have to speed learn Swift in two weeks; there existed a library to remedy this very issue: React Native Health (https://github.com/agencyenterprise/react-native-health).
 
-***
  
 
 ## Set up 
