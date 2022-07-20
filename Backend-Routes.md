@@ -17,8 +17,7 @@
 ***
 
 * `GET /api/user/items` - Returns all user_items 
-* `POST /api/user/items` - Associates user with an item
-* `PUT /api/user/items` - Updates user_item quantity
+* `PUT /api/user/items/:id` - Associates user with an item and updates user_item quantity
 
 ### `dokis`
 * `GET /api/dokis` - Returns all starter dokis
