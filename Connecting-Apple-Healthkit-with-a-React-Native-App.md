@@ -1,4 +1,4 @@
-### Getting Started
+## Getting Started
 
 Initially, when we first conceived the idea to create a health tracking app, we assumed there would be a simple API from Apple to connect with to fetch all the necessary data. Unfortunately for us, Apple uses its own programming language, Swift, while we were planning to build our in Javascript with React Native. 
 
@@ -7,7 +7,7 @@ Fortunately, we did not have to speed learn Swift in two weeks; there existed a 
 ***
  
 
-### Set up 
+## Set up 
 
 React Native Health list how to set up with an expo based app in their docs. However, as students only versed in JS and not Swift or apps in general, it was a little confusing at first what we were installing and what the commands we were using were doing. For other students and beginners interested in connecting to the Healthkit or any other SDK, I offer some tips. 
 
@@ -68,7 +68,7 @@ export const useDailyStepCount = (date) => {
   return steps;
 };
 ```
-### Final Notes
+## Final Notes
 
 There are some limitations in building this way. Firstly, we were not able to test on an actual device, not without signing up for an Apple Developer account. We were not able to build an app up to production levels, so this is not a complete set up for an app, but, the xcode simulator offers a robust enough testing environment. This was purely an intellectual exercise for us, to see how much we could learn and build in our final weeks of the bootcamp.
 
