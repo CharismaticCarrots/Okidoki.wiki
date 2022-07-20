@@ -69,6 +69,6 @@ export const useDailyStepCount = (date) => {
 ```
 ## Final Notes
 
-There are some limitations in building this way. Firstly, we were not able to test on an actual device, not without signing up for an Apple Developer account. We were not able to build an app up to production levels, so this is not a complete set up for an app, but, the xcode simulator offers a robust enough testing environment. This was purely an intellectual exercise for us, to see how much we could learn and build in our final weeks of the bootcamp.
+There are some limitations in building this way. Firstly, the set up is not compatible with Expo Go, so we were unable to test on an actual device. The xcode simulator does offer a robust enough testing environment though, and you are able to manipulate data in the Healthkit app through it. 
 
 
