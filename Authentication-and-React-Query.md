@@ -133,11 +133,13 @@ router.post('/signup', async (req, res, next) => {
 ```
 # Front End
 
-## Redux Query
+## React Query
 
 this is where Kristin explains the front end with React Query and secureStorage~ 
 
+# External Accounts
 
+## Google Auth
 
 
 
