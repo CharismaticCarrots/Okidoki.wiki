@@ -1,4 +1,4 @@
-These are steps we used to create our authentication routes and set up our sign up and sign in components. 
+These are steps we used to create our authentication routes and set up our sign up and sign in components. We decided to use two methods for accounts and authentication, to allow users more freedom to chose how they create their accounts. For traditional sign up through our form, we used JSON web tokens and bcrypt for security. And then, for Google sign in, we used `expo-auth-sessions` and `google-auth-something`.
 
 # Back End
 
