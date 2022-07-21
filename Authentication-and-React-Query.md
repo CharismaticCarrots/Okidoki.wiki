@@ -1,4 +1,4 @@
-These are steps we used to create our authentication routes and set up our sign up and sign in components. We decided to use two methods for accounts and authentication, to allow users more freedom to chose how they create their accounts. For traditional sign up through our form, we used JSON web tokens and bcrypt for security. And then, for Google sign in, we used `expo-auth-sessions` and `google-auth-something`.
+These are steps we used to create our authentication routes and set up our sign up and sign in components. We decided to use two methods for accounts and authentication, to allow users more freedom to chose how they create their accounts. For traditional sign up through our form, we used JSON web tokens and bcrypt for security. And then, for Google sign in, we used [expo-auth-sessions](https://docs.expo.dev/versions/latest/sdk/auth-session/) and [google-auth-library](https://cloud.google.com/nodejs/docs/reference/google-auth-library/latest).
 
 # Back End
 
@@ -141,6 +141,11 @@ this is where Kristin explains the front end with React Query and secureStorage~
 
 ## Google Auth
 
+Set up
+1. set up a google client iOS type ID here: https://console.cloud.google.com/ / https://www.appypie.com/faqs/how-to-create-ios-client-id
+2. follow the expo directions for installation
+3. useEffect
+4. useMutation
 
 
 
