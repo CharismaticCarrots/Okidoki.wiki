@@ -67,4 +67,12 @@ _if there are no conflicts, double check with `git status` and then proceed..._
 
 - `git push origin <<branch>>` 
 - Open a pull request (in github) 
-- Slack teammates that you created one!
+- Slack teammates that you created one! (or better yet integrate GitHub with slack so you can get notifications when things are updated)
+
+### 5. Git workflow for code review:
+
+1. `git fetch origin`  fetches all the remote branches added to the repo
+2. `git checkout THE-BRANCH-YOURE-REVIEWING`  switch into the branch you're reviewing to run and test it
+3. `git pull origin THE-BRANCH-YOURE-REVIEWING` updates the local branch to the remote version
+4. If you need you make changes to the branch, still use `git add`, `git commit`, `git push` to make the changes but let the original owner know that you're making changes to their branch
+5. `git branch -d <local-branch>` deletes the local branch
